@@ -27,7 +27,7 @@
   if (ok) {
     go.href = to;
     document.getElementById("target").textContent = to;
-    setTimeout(function () { location.href = to; }, 600);
+    setTimeout(function () { location.replace(to); }, 600);
   } else {
     document.getElementById("tip").textContent = "这个中继链接里没有有效的跳转目标。";
     go.style.display = "none";
